@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Agenda Esportiva 2026</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-content">
+
+            <div class="logo">
+
+                ⚽ Agenda
+                <span>Esportiva</span>
+
+            </div>
+
+            <nav>
+
+                <a href="#agenda">
+                    Jogos
+                </a>
+
+                <a href="#destaques">
+                    Destaques
+                </a>
+
+                <a href="#favoritosSection">
+                    Favoritos
+                </a>
+
+            </nav>
+
+            <button
+                id="temaBtn"
+                class="tema-btn">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-overlay">
+
+            <div class="hero-texto">
+
+                <span class="hero-tag">
+                    TEMPORADA 2026
+                </span>
+
+                <h1>
+
+                    Copa do Mundo FIFA 2026
+                    <br>
+                    VNL Feminina e Masculina
+
+                </h1>
+
+                <p>
+
+                    Todos os jogos em um único lugar.
+                    Horários de Brasília,
+                    favoritos e calendário.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="hero-slider">
+
+            <img
+                src="img/banner.png"
+                class="slide ativo">
+
+            <img
+                src="img/estadio.png"
+                class="slide">
+
+            <img
+                src="img/estadio2.webp"
+                class="slide">
+
+            <img
+                src="img/jogofutebol.webp"
+                class="slide">
+
+            <img
+                src="img/torcedor.webp"
+                class="slide">
+
+        </div>
+
+    </section>
+
+    <!-- CONTAINER -->
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-box">
+
+                <h3>
+
+                    <i class="fa-solid fa-trophy"></i>
+                    Competições
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Copa do Mundo 2026
+                    </li>
+
+                    <li>
+                        VNL Feminina
+                    </li>
+
+                    <li>
+                        VNL Masculina
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="sidebar-box">
+
+                <h3>
+
+                    <i class="fa-solid fa-filter"></i>
+                    Filtros
+
+                </h3>
+
+                <select id="filtroEsporte">
+
+                    <option value="">
+                        Todos os esportes
+                    </option>
+
+                    <option value="Futebol">
+                        Futebol
+                    </option>
+
+                    <option value="Vôlei Feminino">
+                        Vôlei Feminino
+                    </option>
+
+                    <option value="Vôlei Masculino">
+                        Vôlei Masculino
+                    </option>
+
+                </select>
+
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="Pesquisar seleção...">
+
+            </div>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main>
+
+            <!-- PRÓXIMO BRASIL -->
+
+            <section>
+
+                <h2 class="section-title">
+
+                    🇧🇷 Próximo jogo do Brasil
+
+                </h2>
+
+                <div id="proximoBrasil">
+
+                </div>
+
+            </section>
+
+            <!-- FAVORITOS -->
+
+            <section
+                id="favoritosSection">
+
+                <h2 class="section-title">
+
+                    ⭐ Favoritos
+
+                </h2>
+
+                <div
+                    id="favoritos"
+                    class="jogos-grid">
+
+                </div>
+
+            </section>
+
+            <!-- AGENDA -->
+
+            <section id="agenda">
+
+                <h2 class="section-title">
+
+                    📅 Agenda de Jogos
+
+                </h2>
+
+                <div
+                    id="listaJogos"
+                    class="jogos-grid">
+
+                </div>
+
+            </section>
+
+            <!-- DESTAQUES -->
+
+            <section
+                id="destaques">
+
+                <h2 class="section-title">
+
+                    🔥 Destaques
+
+                </h2>
+
+                <div class="destaques">
+
+                    <div
+                        class="destaque-card">
+
+                        <img
+                            src="img/copa.jpg"
+                            alt="Copa do Mundo">
+
+                        <div>
+
+                            <h3>
+                                Copa do Mundo 2026
+                            </h3>
+
+                            <p>
+
+                                Todos os jogos da fase
+                                de grupos em horário
+                                de Brasília.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="destaque-card">
+
+                        <img
+                            src="img/vnl.jpg"
+                            alt="VNL Feminina">
+
+                        <div>
+
+                            <h3>
+                                VNL Feminina 2026
+                            </h3>
+
+                            <p>
+
+                                Jogos da Seleção
+                                Brasileira e demais
+                                equipes.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="destaque-card">
+
+                        <img
+                            src="img/vnl.jpg"
+                            alt="VNL Masculina">
+
+                        <div>
+
+                            <h3>
+                                VNL Masculina 2026
+                            </h3>
+
+                            <p>
+
+                                Calendário completo
+                                da Liga das Nações.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            Agenda Esportiva 2026
+
+        </p>
+
+        <p>
+
+            Copa do Mundo FIFA • VNL Feminina • VNL Masculina
+
+        </p>
+
+    </footer>
+
+    <script src="js/jogos.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
